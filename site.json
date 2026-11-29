@@ -1,0 +1,62 @@
+{
+  "name": "Vantage",
+  "tagline": "Understand What’s Next.",
+  "description": "Technology news, explainers and research notes, written independently.",
+  "siteUrl": "",
+  "language": "en-IN",
+  "author": "Vantage Editorial Team",
+  "contact": {
+    "email": "",
+    "formUrl": ""
+  },
+  "aiDisclosure": "Drafted with AI assistance and reviewed by a human editor before publication.",
+  "categories": [
+    {
+      "slug": "ai-technology",
+      "name": "AI & Technology",
+      "description": "AI developments and the technology behind them, explained plainly."
+    },
+    {
+      "slug": "internet-culture",
+      "name": "Internet Culture",
+      "description": "How people use, shape and talk about the internet."
+    },
+    {
+      "slug": "science-discoveries",
+      "name": "Science & Discoveries",
+      "description": "Findings and breakthroughs, with the evidence stated."
+    },
+    {
+      "slug": "digital-business",
+      "name": "Digital Business",
+      "description": "How software and online companies make decisions."
+    },
+    {
+      "slug": "research-insights",
+      "name": "Research & Insights",
+      "description": "Reports and comparisons, each with its method stated."
+    }
+  ],
+  "pages": {
+    "about": {
+      "title": "About",
+      "body": "## Who we are\n\nVantage is a technology publication written by the Vantage Editorial Team. [[OWNER: add one or two honest sentences about who is behind the team.]]\n\n## What we publish\n\nOriginal news summaries, explainers and research notes. We link to the original source for every news item.\n\n## What we have not done\n\nWe do not claim independent product testing or original research unless a story says so and explains how it was done."
+    },
+    "editorial-policy": {
+      "title": "Editorial Policy",
+      "body": "## Independence\n\nEditorial decisions are made by the editor, not by advertisers or companies we write about. [[OWNER: confirm this matches how you operate.]]\n\n## Sourcing\n\nNews items name and link their original sources. We write our own summaries and never copy full articles.\n\n## Facts, analysis and opinion\n\nEvery story is labelled as news, analysis, opinion or explainer so readers can tell them apart.\n\n## Use of AI\n\nSome drafts are prepared with AI assistance. A human editor checks the facts against the original sources before anything is published."
+    },
+    "corrections-policy": {
+      "title": "Corrections Policy",
+      "body": "## Reporting an error\n\nUse the [Contact page](/contact/) to tell us about a mistake. Please include the page address and what is wrong.\n\n## How we correct\n\nWe fix the error, add a dated note at the bottom of the story, and update the story’s modified date. Significant errors are noted clearly."
+    },
+    "contact": {
+      "title": "Contact",
+      "body": "## Get in touch\n\n{{CONTACT}}"
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "body": "## What this site collects\n\nThis site has no accounts, comments or advertising. It stores one setting in your browser (light or dark theme). Our hosting provider may process technical data such as IP addresses to deliver the site.\n\n## Changes\n\nIf we add analytics, advertising or a newsletter, we will update this page first. [[OWNER: have this page reviewed before you add ads or analytics.]]"
+    }
+  }
+}
