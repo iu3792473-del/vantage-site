@@ -2,7 +2,7 @@
   "name": "Vantage",
   "tagline": "Understand What’s Next.",
   "description": "Technology news, explainers and research notes, written independently.",
- "siteUrl": "https://vantage-india.pages.dev",
+  "siteUrl": "https://vantage-india.krishnaku8787.workers.dev",
   "language": "en-IN",
   "author": "Vantage Editorial Team",
   "contact": {
@@ -40,11 +40,11 @@
   "pages": {
     "about": {
       "title": "About",
-      "body": "## Who we are\n\nVantage is a technology publication written by the Vantage Editorial Team. [[OWNER: add one or two honest sentences about who is behind the team.]]\n\n## What we publish\n\nOriginal news summaries, explainers and research notes. We link to the original source for every news item.\n\n## What we have not done\n\nWe do not claim independent product testing or original research unless a story says so and explains how it was done."
+      "body": "## Who we are\n\nVantage is a technology publication written by the Vantage Editorial Team.\n\n## What we publish\n\nOriginal news summaries, explainers and research notes. We link to the original source for every news item.\n\n## What we have not done\n\nWe do not claim independent product testing or original research unless a story says so and explains how it was done."
     },
     "editorial-policy": {
       "title": "Editorial Policy",
-      "body": "## Independence\n\nEditorial decisions are made by the editor, not by advertisers or companies we write about. [[OWNER: confirm this matches how you operate.]]\n\n## Sourcing\n\nNews items name and link their original sources. We write our own summaries and never copy full articles.\n\n## Facts, analysis and opinion\n\nEvery story is labelled as news, analysis, opinion or explainer so readers can tell them apart.\n\n## Use of AI\n\nSome drafts are prepared with AI assistance. A human editor checks the facts against the original sources before anything is published."
+      "body": "## Independence\n\nEditorial decisions are made by the editor, not by advertisers or companies we write about.\n\n## Sourcing\n\nNews items name and link their original sources. We write our own summaries and never copy full articles.\n\n## Facts, analysis and opinion\n\nEvery story is labelled as news, analysis, opinion or explainer so readers can tell them apart.\n\n## Use of AI\n\nSome drafts are prepared with AI assistance. A human editor checks the facts against the original sources before anything is published."
     },
     "corrections-policy": {
       "title": "Corrections Policy",
@@ -56,7 +56,7 @@
     },
     "privacy": {
       "title": "Privacy Policy",
-      "body": "## What this site collects\n\nThis site has no accounts, comments or advertising. It stores one setting in your browser (light or dark theme). Our hosting provider may process technical data such as IP addresses to deliver the site.\n\n## Changes\n\nIf we add analytics, advertising or a newsletter, we will update this page first. [[OWNER: have this page reviewed before you add ads or analytics.]]"
+      "body": "## What this site collects\n\nThis site has no accounts, comments or advertising. It stores one setting in your browser (light or dark theme). Our hosting provider may process technical data such as IP addresses to deliver the site.\n\n## Changes\n\nIf we add analytics, advertising or a newsletter, we will update this page first."
     }
   }
 }
