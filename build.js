@@ -86,7 +86,7 @@ const nav = () => `<a href="/articles/">Latest</a>` + cats.map(c => `<a href="/c
 function layout({ title, desc, p, body, type = 'website', ld = [], noindex = false, img = '' }) {
   const full = title === site.name ? `${site.name}: ${site.tagline}` : `${title} | ${site.name}`;
   const url = base ? base + p : '';
-  return `<!DOCTYPE html><html lang="${site.language}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  return `<!DOCTYPE html><html lang="${site.language}"><head><head><meta name="monetag" content="475373fd410428626e25e7672c67e6c2"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(full)}</title><meta name="description" content="${esc(desc)}">${noindex ? '<meta name="robots" content="noindex">' : ''}
 ${url ? `<link rel="canonical" href="${esc(url)}">` : ''}<link rel="alternate" type="application/rss+xml" title="${esc(site.name)}" href="/feed.xml">
 <meta property="og:title" content="${esc(full)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="${type}"><meta property="og:site_name" content="${esc(site.name)}">${url ? `<meta property="og:url" content="${esc(url)}">` : ''}${img && base ? `<meta property="og:image" content="${esc(base + img)}">` : ''}
