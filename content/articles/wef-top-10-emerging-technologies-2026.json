@@ -1,0 +1,39 @@
+{
+  "status": "published",
+  "slug": "ten-emerging-technologies-to-watch-2026",
+  "title": "Ten emerging technologies to watch in 2026: what the WEF report highlights",
+  "seoTitle": "10 Emerging Technologies to Watch in 2026 | Vantage",
+  "excerpt": "The World Economic Forum’s 2026 list spans energy, materials, health and computing. Here is what the ten technologies mean and why they matter.",
+  "seoDescription": "A clear guide to the World Economic Forum’s 2026 top 10 emerging technologies, including grid-connected energy, direct lithium extraction, AI world models and post-quantum cryptography.",
+  "category": "research-insights",
+  "contentType": "explainer",
+  "author": "Vantage Editorial Team",
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "aiAssisted": true,
+  "tags": [
+    "emerging technologies",
+    "World Economic Forum",
+    "science",
+    "AI",
+    "energy",
+    "cryptography"
+  ],
+  "body": "The World Economic Forum (WEF), working with science publisher Frontiers, published its 2026 edition of the *Top 10 Emerging Technologies* report on 23 June. Now in its 14th edition, the report looks at technologies that are moving closer to practical use across energy, materials, health and computing.\n\nThe report says technologies were considered for their novelty, development progress and potential impact. Its methodology describes an AI-supported nomination process, followed by expert consultations and further assessment. The report is a snapshot of areas attracting attention; it is not a guarantee that every technology will become widely used.\n\n## The ten technologies, in plain language\n\n1. **Everything-to-grid energy:** Buildings, electric vehicles and other devices could both use electricity and return stored power to the grid when needed.\n2. **Direct lithium extraction:** Methods aim to recover lithium directly from brines, potentially reducing the time and land associated with conventional evaporation approaches.\n3. **Passive radiative cooling materials:** Special surfaces are designed to release heat as thermal radiation, helping them stay cooler without using electricity for active cooling.\n4. **PFAS destruction:** Researchers are developing ways to break down persistent PFAS chemicals, often called “forever chemicals”.\n5. **Precision fermentation:** Microorganisms are programmed or selected to produce useful ingredients such as proteins, fats and other molecules.\n6. **Exosome drug delivery:** Research explores using tiny biological particles to carry therapeutic material to particular parts of the body.\n7. **Personalized mRNA cancer vaccines:** These experimental approaches are designed around features of an individual patient’s tumour.\n8. **Quantum simulation for drug discovery:** Quantum computing approaches may help model molecular behaviour relevant to developing medicines.\n9. **World models:** AI systems are being developed to represent how environments and physical systems behave, rather than only predicting the next piece of text.\n10. **Lattice-based cryptography:** Mathematical methods based on lattice problems are being used in cryptographic systems designed to withstand attacks from future quantum computers.\n\nThese are short descriptions of the topics in the WEF report, not independent assessments of the performance or readiness of every technology.\n\n## Why the list is broader than AI\n\nSeveral entries deal with physical systems: electricity networks, materials, chemical processes, food ingredients and medicine. That makes the report broader than a list of new apps or chatbots. It points to research that could affect how energy is stored, how materials are produced and how some future treatments are developed.\n\nThe report also highlights technologies that may become more tailored to a particular person or setting, as well as approaches intended to use fewer resources. Those are themes across the report, not promises that every listed technology will deliver the same benefits.\n\n## One example already moving into standards: post-quantum cryptography\n\nThe WEF includes lattice-based cryptography among its ten technologies. This area is relevant because sufficiently capable future quantum computers could threaten some public-key cryptography used today.\n\nThere has already been a concrete standards step. On 13 August 2024, the US National Institute of Standards and Technology (NIST) approved three post-quantum cryptography standards: FIPS 203, FIPS 204 and FIPS 205. FIPS 203 covers key establishment; FIPS 204 and FIPS 205 cover digital signatures. NIST says these standards are designed to resist attacks from quantum computers.\n\nThis does not mean ordinary users need to change their settings today. The transition involves technology providers and organisations updating systems and services over time.\n\n## What to take away\n\nA “top 10” list is a guide to technologies receiving attention, not a ranking of guaranteed winners. Each area still faces questions about cost, safety, reliability, regulation, manufacturing and whether it can work at scale.\n\nFor readers, the useful question is not simply which technology sounds futuristic. It is what evidence shows that it works, what obstacles remain and who may be affected as it moves from research towards everyday use.\n\n*This article summarises the WEF report and NIST’s published standards. It does not provide medical, investment or cybersecurity advice.*",
+  "sources": [
+    {
+      "publisher": "World Economic Forum",
+      "publishedAt": "2026-06-23",
+      "url": "https://www.weforum.org/publications/top-10-emerging-technologies-of-2026/"
+    },
+    {
+      "publisher": "World Economic Forum — Methodology appendix",
+      "url": "https://www.weforum.org/publications/top-10-emerging-technologies-of-2026/appendix-methodology-d5a84ec9e4"
+    },
+    {
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "publishedAt": "2024-08-13",
+      "url": "https://www.nist.gov/news-events/news/2024/08/announcing-approval-three-federal-information-processing-standards-fips"
+    }
+  ]
+}
