@@ -2,7 +2,7 @@
   "name": "Vantage",
   "tagline": "Understand What’s Next.",
   "description": "Technology news, explainers and research notes, written independently.",
-  "siteUrl": "https://vantage-india.krishnaku8787.workers.dev",
+  "siteUrl": "https://vantage-india.vantage-india.workers.dev",
   "language": "en-IN",
   "author": "Vantage Editorial Team",
   "contact": {
@@ -44,7 +44,7 @@
     },
     "editorial-policy": {
       "title": "Editorial Policy",
-      "body": "## Independence\n\nEditorial decisions are made by the editor, not by advertisers or companies we write about.\n\n## Sourcing\n\nNews items name and link their original sources. We write our own summaries and never copy full articles.\n\n## Facts, analysis and opinion\n\nEvery story is labelled as news, analysis, opinion or explainer so readers can tell them apart.\n\n## Use of AI\n\nSome drafts are prepared with AI assistance. A human editor checks the facts against the original sources before anything is published."
+      "body": "## Independence\n\nEditorial decisions are made by the editor, not by advertisers or companies we write about.\n\n## Sourcing\n\nNews items name and link their original sources. We write our own summaries and never copy full articles.\n\n## Facts, analysis and opinion\n\nEvery story is labelled as news, analysis, opinion or explainer so readers can tell them apart.\n\n## Use of AI\n\nSome drafts are prepared with AI assistance. A human editor checks the facts against the original sources before anything is published.\n\n## Advertising\n\nThe site shows ads from a third-party ad network. Ads are kept separate from our stories. Advertisers and the ad network do not influence what we publish or how we describe companies."
     },
     "corrections-policy": {
       "title": "Corrections Policy",
@@ -56,7 +56,7 @@
     },
     "privacy": {
       "title": "Privacy Policy",
-      "body": "## What this site collects\n\nThis site has no accounts, comments or advertising. It stores one setting in your browser (light or dark theme). Our hosting provider may process technical data such as IP addresses to deliver the site.\n\n## Changes\n\nIf we add analytics, advertising or a newsletter, we will update this page first."
+      "body": "## What this site collects\n\nThis site has no accounts or comments. It stores one setting in your browser (light or dark theme). Our hosting provider may process technical data such as IP addresses to deliver the site.\n\n## Advertising\n\nThis site shows ads from a third-party ad network (Monetag). Ad providers may use cookies or similar technologies, and may process data such as your IP address and device information, to show and measure ads. We do not control their data practices. Please read the ad network’s own privacy policy.\n\n## Changes\n\nIf we add analytics or a newsletter, or change how ads work, we will update this page first."
     }
   }
 }
