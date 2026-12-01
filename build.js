@@ -16,6 +16,7 @@ let owner = 0;
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const slug = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80);
 const fd = d => new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata' });
+const fdt = d => /T\d/.test(String(d)) ? new Date(d).toLocaleString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata' }).replace(/\b(am|pm)\b/i, m => m.toLowerCase()) + ' IST' : fd(d);
 const isDate = d => typeof d === 'string' && !isNaN(new Date(d));
 const inl = t => esc(t)
   .replace(/\[\[OWNER:(.*?)\]\]/g, (_, m) => { owner++; return `<mark>Owner input needed:${m}</mark>`; })
@@ -81,16 +82,19 @@ h1{font:800 clamp(32px,6vw,54px)/1.05 Georgia,serif;letter-spacing:-.03em;margin
 .box{border:1px solid var(--line);background:var(--surf);border-radius:10px;padding:4px 18px 12px;margin:28px 0}.box h2{font-size:20px}
 img{max-width:100%;height:auto;border-radius:10px}mark{background:#F2B65D;color:#101B2D;padding:0 4px;border-radius:3px}
 form.s{display:flex;gap:8px;max-width:560px;width:100%}.hero>*{min-width:0}form.s input{flex:1;min-width:0;width:100%;min-height:46px;padding:0 12px;border:1.5px solid var(--ink);border-radius:10px;background:var(--surf);color:var(--ink);font:inherit}
+form.s{margin-bottom:6px}.top{display:grid;grid-template-columns:1.6fr 1fr;gap:34px;margin:22px 0 10px}.lead h2{font:800 clamp(28px,4.5vw,42px)/1.1 Georgia,serif;letter-spacing:-.02em;margin:.2em 0 .4em}.lead h2 a{text-decoration:none}.more h2{font-size:20px;margin:0 0 6px;border-top:2px solid var(--ink);padding-top:10px}.cmp{padding:12px 0;border-bottom:1px solid var(--line)}.cmp h3{font-size:18px;margin:.2em 0}.cmp h3 a{text-decoration:none}.cmp h3 a:hover,.lead h2 a:hover{color:var(--acc)}
+@media(max-width:800px){.top{grid-template-columns:1fr}}
+.share{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.share a,.share button{display:inline-block;min-height:40px;padding:8px 14px;border:1px solid var(--line);background:var(--surf);border-radius:8px;text-decoration:none;font-size:15px}.share a:hover,.share button:hover{border-color:var(--acc)}
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-size:15px;margin-top:40px}footer .fl{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:10px}`;
 const nav = () => `<a href="/articles/">Latest</a>` + cats.map(c => `<a href="/category/${c.slug}/">${esc(c.name)}</a>`).join('');
 function layout({ title, desc, p, body, type = 'website', ld = [], noindex = false, img = '' }) {
   const full = title === site.name ? `${site.name}: ${site.tagline}` : `${title} | ${site.name}`;
   const url = base ? base + p : '';
-  return `<!DOCTYPE html><html lang="${site.language}"><head><head><meta name="monetag" content="475373fd410428626e25e7672c67e6c2"><meta charset="utf-8"><script>(function(s){s.dataset.zone='12389250',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script><meta name="viewport" content="width=device-width,initial-scale=1">
+  return `<!DOCTYPE html><html lang="${site.language}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(full)}</title><meta name="description" content="${esc(desc)}">${noindex ? '<meta name="robots" content="noindex">' : ''}
 ${url ? `<link rel="canonical" href="${esc(url)}">` : ''}<link rel="alternate" type="application/rss+xml" title="${esc(site.name)}" href="/feed.xml">
 <meta property="og:title" content="${esc(full)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="${type}"><meta property="og:site_name" content="${esc(site.name)}">${url ? `<meta property="og:url" content="${esc(url)}">` : ''}${img && base ? `<meta property="og:image" content="${esc(base + img)}">` : ''}
-<meta name="theme-color" content="#101B2D">
+<meta name="theme-color" content="#101B2D">${site.googleSiteVerification ? `<meta name="google-site-verification" content="${esc(site.googleSiteVerification)}">` : ''}${site.headHtml || ''}
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <style>${CSS}</style>${ld.map(o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`).join('')}</head><body>
 <header><div class="w bar"><a class="logo" href="/">${esc(site.name)}<i>.</i></a><span class="sp"></span><nav aria-label="Main">${nav()}<a href="/search/">Search</a></nav><button id="th" aria-label="Switch light or dark theme"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></button></div></header>
@@ -105,7 +109,7 @@ const out = (p, c) => { files[p] = c; };
 // ---------- pages ----------
 out('index.html', layout({ title: site.name, desc: site.description, p: '/', ld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: base || undefined }],
   body: `<section class="hero"><h1>${esc(site.tagline)}</h1><p class="lede">${esc(site.description)}</p><form class="s" action="/search/" role="search"><label class="sr" for="q">Search</label><input id="q" name="q" type="search" placeholder="Search stories"><button>Search</button></form></section>
-<h2 style="margin-top:12px">Latest</h2>${all.length ? list(all.slice(0, 9)) : `<div class="empty"><strong>Our first stories are being prepared.</strong><br>Until then, read how we work in our <a href="/editorial-policy/">Editorial Policy</a>, or follow the <a href="/feed.xml">RSS feed</a>.</div>`}
+${all.length ? `<section class="top"><article class="lead"><div class="tag">${esc(catOf(all[0].category).name)}</div><h2><a href="/articles/${all[0].slug}/">${esc(all[0].title)}</a></h2>${all[0].coverImage && all[0].coverImage.src ? `<p><img src="${esc(all[0].coverImage.src)}" alt="${esc(all[0].coverImage.alt || '')}"></p>` : ''}<p class="lede" style="font-size:19px">${esc(all[0].excerpt)}</p><div class="meta">${esc(authorOf(all[0]))} · ${fdt(all[0].publishedAt)} · ${all[0].mins} min read</div></article>${all.length > 1 ? `<aside class="more"><h2>More top stories</h2>${all.slice(1, 5).map(a => `<div class="cmp"><div class="tag">${esc(catOf(a.category).name)}</div><h3><a href="/articles/${a.slug}/">${esc(a.title)}</a></h3><div class="meta">${fdt(a.publishedAt)} · ${a.mins} min read</div></div>`).join('')}</aside>` : ''}</section>${all.length > 5 ? `<h2>Latest</h2>${list(all.slice(5, 14))}` : ''}` : `<h2 style="margin-top:12px">Latest</h2><div class="empty"><strong>Our first stories are being prepared.</strong><br>Until then, read how we work in our <a href="/editorial-policy/">Editorial Policy</a>, or follow the <a href="/feed.xml">RSS feed</a>.</div>`}
 <h2>Browse by topic</h2><div class="grid">${cats.map(c => `<article class="card"><h3><a href="/category/${c.slug}/">${esc(c.name)}</a></h3><p>${esc(c.description)}</p><div class="meta">${all.filter(a => a.category === c.slug).length} stories</div></article>`).join('')}</div>
 <h2>How we work</h2><div class="grid">
 <article class="card"><h3>Sources you can check</h3><p>News stories link to their original sources so you can read them yourself.</p></article>
@@ -122,17 +126,18 @@ for (const a of all) {
   const c = catOf(a.category), url = base + `/articles/${a.slug}/`, img = a.coverImage && a.coverImage.src;
   const rel = [...all.filter(x => x !== a && x.category === a.category), ...all.filter(x => x !== a && x.category !== a.category)].slice(0, 3);
   const heads = [...a.body.matchAll(/^##\s+(.*)$/gm)].map(m => m[1]);
-  const upd = a.updatedAt && fd(a.updatedAt) !== fd(a.publishedAt);
+  const upd = a.updatedAt && fdt(a.updatedAt) !== fdt(a.publishedAt);
   out(`articles/${a.slug}/index.html`, layout({ title: a.seoTitle || a.title, desc: a.seoDescription || a.excerpt, p: `/articles/${a.slug}/`, type: 'article', img: img || '',
     ld: [{ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: a.title, description: a.seoDescription || a.excerpt, datePublished: a.publishedAt, dateModified: a.updatedAt || a.publishedAt, author: { '@type': authorOf(a) === site.author ? 'Organization' : 'Person', name: authorOf(a) }, publisher: { '@type': 'Organization', name: site.name }, mainEntityOfPage: base ? url : undefined, image: img && base ? base + img : undefined },
       { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: base + '/' }, { '@type': 'ListItem', position: 2, name: c.name, item: base + `/category/${c.slug}/` }, { '@type': 'ListItem', position: 3, name: a.title }] }],
     body: `<article class="art"><nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/category/${c.slug}/">${esc(c.name)}</a></nav>
 <div style="margin-top:14px"><span class="pill">${esc(({ news: 'News', analysis: 'Analysis', opinion: 'Opinion', explainer: 'Explainer' })[a.contentType] || 'Article')}</span><span class="tag">${esc(c.name)}</span></div>
 <h1>${esc(a.title)}</h1><p class="dek">${esc(a.excerpt)}</p>
-<div class="meta">By ${esc(authorOf(a))} · Published ${fd(a.publishedAt)}${upd ? ` · Updated ${fd(a.updatedAt)}` : ''} · ${a.mins} min read</div>
+<div class="meta">By ${esc(authorOf(a))} · Published ${fdt(a.publishedAt)}${upd ? ` · Updated ${fdt(a.updatedAt)}` : ''} · ${a.mins} min read</div>
 ${a.aiGenerated || a.aiAssisted ? `<p class="meta"><em>${esc(site.aiDisclosure)}</em></p>` : ''}
+${base ? `<div class="share"><a href="https://wa.me/?text=${encodeURIComponent(a.title + ' ' + url)}" rel="noopener">WhatsApp</a><a href="https://twitter.com/intent/tweet?text=${encodeURIComponent(a.title)}&amp;url=${encodeURIComponent(url)}" rel="noopener">Post on X</a><button type="button" id="cp" data-u="${esc(url)}">Copy link</button></div><script>document.getElementById('cp').onclick=function(){var b=this;try{navigator.clipboard.writeText(b.dataset.u).then(function(){b.textContent='Link copied'})}catch(e){b.textContent='Copy not supported'}}</script>` : ''}
 ${img ? `<p><img src="${esc(img)}" alt="${esc(a.coverImage.alt || '')}" loading="eager"></p>` : ''}
-${heads.length >= 3 ? `<nav class="box" aria-label="Contents"><h2>In this article</h2>${heads.map(h => `<div><a href="#${slug(h)}">${esc(h)}</a></div>`).join('')}</nav>` : ''}
+${a.contentType !== 'news' && heads.length >= 4 ? `<nav class="box" aria-label="Contents"><h2>In this article</h2>${heads.map(h => `<div><a href="#${slug(h)}">${esc(h)}</a></div>`).join('')}</nav>` : ''}
 <div class="body">${md(a.body)}</div>
 ${Array.isArray(a.corrections) && a.corrections.length ? `<aside class="box"><h2>Corrections and updates</h2><ul>${a.corrections.map(x => `<li><strong>${esc(fd(x.date))}:</strong> ${esc(x.text)}</li>`).join('')}</ul></aside>` : ''}
 ${Array.isArray(a.sources) && a.sources.length ? `<section class="box"><h2>Sources and references</h2><ol>${a.sources.map(s => `<li>${esc(s.publisher || 'Source')}${s.publishedAt && isDate(s.publishedAt) ? `, ${fd(s.publishedAt)}` : ''}${/^https?:\/\//.test(s.url || '') ? ` · <a href="${esc(s.url)}" rel="noopener">${esc(s.url)}</a>` : ''}</li>`).join('')}</ol></section>` : ''}
