@@ -5,7 +5,6 @@ const fs = require('fs'), path = require('path');
 const R = __dirname, D = path.join(R, 'dist');
 const site = JSON.parse(fs.readFileSync(path.join(R, 'site.json'), 'utf8'));
 const base = (process.env.SITE_URL || site.siteUrl || '').replace(/\/+$/, '');
-const base = (process.env.SITE_URL || site.siteUrl || '').replace(/\/+$/, '');
 const cats = site.categories, problems = [];
 const contact = site.contact || {};
 const hasContact = !!(contact.email || contact.formUrl);
