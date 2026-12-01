@@ -1,0 +1,57 @@
+{
+  "title": "Jensen Huang to testify to Congress this week over China-related chip questions",
+  "slug": "nvidia-huang-congress-testimony-china-chip-questions",
+  "excerpt": "Nvidia’s chief executive faces closed-door and public hearings this week. Here is what is scheduled, what lawmakers are examining and what remains unknown.",
+  "body": "## Key points\n\n- Nvidia chief executive Jensen Huang is due to appear before US lawmakers this week, starting with closed-door interviews with three House committees on 1 December, according to several business outlets.\n- A public hearing before the Senate Banking Committee is scheduled for later in the week. Most reports say Thursday, 3 December; one gives 4 December.\n- Lawmakers are examining reported ties between Huang and a former cloud-computing executive whom US intelligence reportedly suspects of working for China, and whether advanced Nvidia chips were diverted to China. These are reported allegations. We have not seen findings published by Congress.\n- Nvidia’s general counsel, Tim Teter, is reported to be due for transcribed interviews with the same House committees on 2 December.\n\n## What is scheduled\n\nHuang’s week in Washington begins with closed-door interviews on Tuesday with three House committees, according to reports by Briefs and Cryptonews. A public appearance before the Senate Banking Committee follows later in the week. Reports differ on the date: most say Thursday, 3 December, while OnInvest, citing CNBC, gives 4 December. Readers should check the committee’s own schedule.\n\n## What lawmakers are examining\n\nYahoo Finance reports that the House committees are investigating Huang’s ties to a person described as a suspected Chinese operative, and the possible diversion of advanced Nvidia chips to China. Other outlets describe the person as a former cloud-computing executive suspected by US intelligence of working for China. We have not named the individual, because the claims come from reports and no findings have been published.\n\n## Background\n\nTechCrunch reported on 23 November that Nvidia brought Huang back as chief executive after he had left the role, and that President Donald Trump had reportedly called into a board meeting to advocate for his return. We have not independently confirmed those details.\n\n## Why it matters\n\nNvidia’s chips sit at the centre of the AI boom, and US export controls on advanced chips to China have been a continuing policy question. A Yahoo news bulletin reported that US technology stocks rose on Monday as investors braced for the testimony.\n\nAnalysis: the hearings matter beyond one company. Investors and policymakers will read the answers for signals about how strictly chip exports are policed and how Nvidia manages risk. That is an interpretation, not a reported fact. This article is not investment advice.\n\n## What we do not know yet\n\n- What Huang will tell lawmakers.\n- Whether transcripts of the closed-door sessions will be released. OnInvest, citing CNBC, said this was unclear.\n- Whether the Senate hearing is on 3 or 4 December.\n- Nvidia’s full response to the allegations. Check Nvidia’s own statements.",
+  "category": "ai-technology",
+  "contentType": "news",
+  "tags": [
+    "Nvidia",
+    "AI chips",
+    "Congress",
+    "export controls"
+  ],
+  "author": "Vantage Editorial Team",
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "coverImage": {
+    "src": "",
+    "alt": ""
+  },
+  "sources": [
+    {
+      "publisher": "Yahoo Finance, What to watch this week",
+      "url": "https://finance.yahoo.com/technology/article/nvidia-the-openai-crystal-ball-and-a-curiously-strong-us-consumer-what-to-watch-this-week-175846096.html",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "publisher": "Briefs, Nvidia CEO Jensen Huang will testify before Congress this week",
+      "url": "https://www.briefs.co/news/nvidia-ceo-jensen-huang-will-testify-before-congress-this-we/",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "publisher": "Cryptonews, Nvidia faces a pivotal week as Jensen Huang heads to Washington",
+      "url": "https://cryptonews.net/news/legal/33825443/"
+    },
+    {
+      "publisher": "OnInvest, A turning point: how Huang’s testimony will affect Nvidia",
+      "url": "https://en.oninvest.com/article/a-turning-point-how-huang-s-testimony-before-congress-will-affect-nvidia-and-the-entire-ai-boom",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "publisher": "Yahoo News, Latest news bulletin, 30 November 2026",
+      "url": "https://sg.news.yahoo.com/latest-news-bulletin-november-30th-170026407.html",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "publisher": "TechCrunch, Nvidia reverses course and brings Jensen Huang back as CEO",
+      "url": "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/",
+      "publishedAt": "2026-11-23"
+    }
+  ],
+  "seoTitle": "Jensen Huang to testify to Congress over China chip issues",
+  "seoDescription": "Nvidia’s CEO faces House and Senate hearings this week. What is scheduled, what lawmakers are examining, and what is still unknown.",
+  "aiGenerated": true,
+  "corrections": [],
+  "status": "draft"
+}

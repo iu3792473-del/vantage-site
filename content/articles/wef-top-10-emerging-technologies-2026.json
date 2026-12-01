@@ -1,39 +1,58 @@
 {
-  "status": "published",
-  "slug": "ten-emerging-technologies-to-watch-2026",
-  "title": "Ten emerging technologies to watch in 2026: what the WEF report highlights",
-  "seoTitle": "10 Emerging Technologies to Watch in 2026 | Vantage",
-  "excerpt": "The World Economic Forum’s 2026 list spans energy, materials, health and computing. Here is what the ten technologies mean and why they matter.",
-  "seoDescription": "A clear guide to the World Economic Forum’s 2026 top 10 emerging technologies, including grid-connected energy, direct lithium extraction, AI world models and post-quantum cryptography.",
-  "category": "research-insights",
+  "title": "Ten technologies to watch: what the World Economic Forum’s 2026 list says",
+  "slug": "wef-top-10-emerging-technologies-2026",
+  "excerpt": "A plain-language guide to the World Economic Forum’s 2026 list of emerging technologies, with a closer look at personalized cancer vaccines and quantum-safe encryption.",
+  "body": "Every year the World Economic Forum (WEF) and the science publisher Frontiers publish a list of technologies they think are close to moving from the lab into everyday use. The 2026 edition, the 14th, appeared on 23 June 2026. According to the WEF, entries are judged on novelty, development progress and potential impact. The methodology says the list was narrowed from more than 1,200 candidates to about 80, then 20, then ten, using an AI-based discovery tool together with expert consultation.\n\n## The ten technologies at a glance\n\nThese one-line descriptions follow the WEF’s own summaries. We have not independently verified every item, so treat this as a guide to the list, not a verdict on each technology.\n\n1. **Everything-to-grid energy:** buildings, vehicles and devices that can store electricity and send it back to the grid.\n2. **Direct lithium extraction:** recovering lithium from brine in hours rather than months, without large evaporation ponds.\n3. **Passive radiative cooling materials:** surfaces that shed heat into space so they can stay cooler than the air without electricity.\n4. **PFAS destruction:** methods for breaking down the long-lasting “forever chemicals”.\n5. **Precision fermentation:** using engineered microbes to produce proteins, fats and other molecules.\n6. **Exosome drug delivery:** engineering the body’s own tiny carriers to deliver medicines to hard-to-reach places.\n7. **Personalized mRNA cancer vaccines:** treatments built from the mutations in an individual patient’s tumour.\n8. **Quantum simulation for drug discovery:** modelling molecules more precisely than ordinary computers can.\n9. **World models:** AI systems that learn how physical environments behave.\n10. **Lattice-based cryptography:** encryption designed to hold up against future quantum computers.\n\n## What stands out\n\nA Frontiers release about the report says eight of the ten act directly on physical systems such as power grids, medicine and materials, which it frames as a shift away from software-first AI. The WEF also stresses that many of the technologies are increasingly personal and achieve more with fewer resources. The WEF’s press release says the technologies are expected to have real-world impact within three to five years. That is an expectation, not a guarantee.\n\n## A closer look: personalized cancer vaccines\n\nThe WEF describes these vaccines as made from a patient’s own tumour mutations, and said trials had produced results strong enough to move into phase 3. Since the list appeared, one of those phase 3 trials has reported.\n\nOn 19 August 2026, Merck and Moderna announced that their phase 3 trial, called INTerpath-001, met its main goals. The trial enrolled 1,137 patients whose stage IIB to IV melanoma had been surgically removed. It compared an experimental personalized vaccine, intismeran autogene, plus the drug Keytruda against Keytruda alone. According to the companies, this is the first positive phase 3 result for an individualized neoantigen therapy and for an mRNA-based cancer therapy.\n\nResults presented in October at a major cancer conference were reported to show a 42% reduction in the risk of recurrence or death, while overall survival data were described as immature. An earlier, smaller phase 2b trial had reported a 49% reduction at five years.\n\nSome cautions matter here. The treatment is still investigational in the sources we read, so check its current regulatory status before relying on this article. The figures come from company announcements and conference reporting. Results in melanoma do not show that the approach will work in other cancers, where trials are earlier. This article is not medical advice.\n\n## A closer look: lattice-based cryptography\n\nMuch of today’s online security depends on public-key encryption that experts expect future quantum computers could break. On 13 August 2024, the US National Institute of Standards and Technology (NIST) finalized its first three post-quantum standards. Two of them are lattice-based: FIPS 203 (ML-KEM), intended as the main standard for general encryption, and FIPS 204 (ML-DSA), a main standard for digital signatures. The third, FIPS 205 (SLH-DSA), also covers signatures but uses different mathematics (hash-based) and is meant as a backup in case ML-DSA proves vulnerable. NIST encouraged organizations to start integrating them.\n\nThe WEF report says the European Union, the US National Security Agency and the payments network SWIFT have set transition deadlines. We have not independently checked those deadlines. For ordinary readers there is little to do except keep software updated, since providers will carry out the upgrades.\n\n## A note on radiative cooling\n\nThe WEF says passive radiative cooling materials are already being written into building codes in California and China. We could not independently confirm that specific claim for this article, so we are reporting it as the WEF’s statement. Researchers also note that coatings can lose performance as they age, which is one reason standardized testing matters.\n\n## How to read a list like this\n\nAnalysis: a “top 10” is a snapshot chosen by a particular panel with a particular method, and this one used an AI tool to help screen candidates. It is a useful map of where researchers and investors are paying attention, not a forecast of which technologies will succeed. The more useful question is what must happen before each technology reaches ordinary people: testing, standards, manufacturing and fair access. The WEF’s own summaries point to those conditions again and again.\n",
+  "category": "science-discoveries",
   "contentType": "explainer",
+  "tags": [
+    "emerging technology",
+    "WEF",
+    "cancer vaccines",
+    "post-quantum cryptography"
+  ],
   "author": "Vantage Editorial Team",
   "publishedAt": "2026-12-01",
   "updatedAt": "2026-12-01",
-  "aiAssisted": true,
-  "tags": [
-    "emerging technologies",
-    "World Economic Forum",
-    "science",
-    "AI",
-    "energy",
-    "cryptography"
-  ],
-  "body": "The World Economic Forum (WEF), working with science publisher Frontiers, published its 2026 edition of the *Top 10 Emerging Technologies* report on 23 June. Now in its 14th edition, the report looks at technologies that are moving closer to practical use across energy, materials, health and computing.\n\nThe report says technologies were considered for their novelty, development progress and potential impact. Its methodology describes an AI-supported nomination process, followed by expert consultations and further assessment. The report is a snapshot of areas attracting attention; it is not a guarantee that every technology will become widely used.\n\n## The ten technologies, in plain language\n\n1. **Everything-to-grid energy:** Buildings, electric vehicles and other devices could both use electricity and return stored power to the grid when needed.\n2. **Direct lithium extraction:** Methods aim to recover lithium directly from brines, potentially reducing the time and land associated with conventional evaporation approaches.\n3. **Passive radiative cooling materials:** Special surfaces are designed to release heat as thermal radiation, helping them stay cooler without using electricity for active cooling.\n4. **PFAS destruction:** Researchers are developing ways to break down persistent PFAS chemicals, often called “forever chemicals”.\n5. **Precision fermentation:** Microorganisms are programmed or selected to produce useful ingredients such as proteins, fats and other molecules.\n6. **Exosome drug delivery:** Research explores using tiny biological particles to carry therapeutic material to particular parts of the body.\n7. **Personalized mRNA cancer vaccines:** These experimental approaches are designed around features of an individual patient’s tumour.\n8. **Quantum simulation for drug discovery:** Quantum computing approaches may help model molecular behaviour relevant to developing medicines.\n9. **World models:** AI systems are being developed to represent how environments and physical systems behave, rather than only predicting the next piece of text.\n10. **Lattice-based cryptography:** Mathematical methods based on lattice problems are being used in cryptographic systems designed to withstand attacks from future quantum computers.\n\nThese are short descriptions of the topics in the WEF report, not independent assessments of the performance or readiness of every technology.\n\n## Why the list is broader than AI\n\nSeveral entries deal with physical systems: electricity networks, materials, chemical processes, food ingredients and medicine. That makes the report broader than a list of new apps or chatbots. It points to research that could affect how energy is stored, how materials are produced and how some future treatments are developed.\n\nThe report also highlights technologies that may become more tailored to a particular person or setting, as well as approaches intended to use fewer resources. Those are themes across the report, not promises that every listed technology will deliver the same benefits.\n\n## One example already moving into standards: post-quantum cryptography\n\nThe WEF includes lattice-based cryptography among its ten technologies. This area is relevant because sufficiently capable future quantum computers could threaten some public-key cryptography used today.\n\nThere has already been a concrete standards step. On 13 August 2024, the US National Institute of Standards and Technology (NIST) approved three post-quantum cryptography standards: FIPS 203, FIPS 204 and FIPS 205. FIPS 203 covers key establishment; FIPS 204 and FIPS 205 cover digital signatures. NIST says these standards are designed to resist attacks from quantum computers.\n\nThis does not mean ordinary users need to change their settings today. The transition involves technology providers and organisations updating systems and services over time.\n\n## What to take away\n\nA “top 10” list is a guide to technologies receiving attention, not a ranking of guaranteed winners. Each area still faces questions about cost, safety, reliability, regulation, manufacturing and whether it can work at scale.\n\nFor readers, the useful question is not simply which technology sounds futuristic. It is what evidence shows that it works, what obstacles remain and who may be affected as it moves from research towards everyday use.\n\n*This article summarises the WEF report and NIST’s published standards. It does not provide medical, investment or cybersecurity advice.*",
+  "coverImage": {
+    "src": "",
+    "alt": ""
+  },
   "sources": [
     {
-      "publisher": "World Economic Forum",
-      "publishedAt": "2026-06-23",
-      "url": "https://www.weforum.org/publications/top-10-emerging-technologies-of-2026/"
+      "publisher": "World Economic Forum, Top 10 Emerging Technologies of 2026",
+      "url": "https://www.weforum.org/publications/top-10-emerging-technologies-of-2026/",
+      "publishedAt": "2026-06-23"
     },
     {
-      "publisher": "World Economic Forum — Methodology appendix",
-      "url": "https://www.weforum.org/publications/top-10-emerging-technologies-of-2026/appendix-methodology-d5a84ec9e4"
+      "publisher": "Frontiers, news release on the WEF report",
+      "url": "https://www.frontiersin.org/news/2026/06/23/tech-race-moves-from-ai-to-factories-hospitals-and-power-grids-world-economic-forum-and-frontiers-reveal-top-10-emerging-technologies-of-2026",
+      "publishedAt": "2026-06-23"
     },
     {
-      "publisher": "National Institute of Standards and Technology (NIST)",
-      "publishedAt": "2024-08-13",
-      "url": "https://www.nist.gov/news-events/news/2024/08/announcing-approval-three-federal-information-processing-standards-fips"
+      "publisher": "NIST, Announcing approval of three post-quantum Federal Information Processing Standards",
+      "url": "https://www.nist.gov/news-events/news/2024/08/announcing-approval-three-federal-information-processing-standards-fips",
+      "publishedAt": "2024-08-13"
+    },
+    {
+      "publisher": "STAT News, on the Merck and Moderna phase 3 melanoma vaccine trial",
+      "url": "https://www.statnews.com/2026/08/19/mrna-cancer-vaccine-trial-melanoma-merck-moderna/",
+      "publishedAt": "2026-08-19"
+    },
+    {
+      "publisher": "Healio, personalized mRNA vaccine and melanoma recurrence",
+      "url": "https://www.healio.com/news/hematology-oncology/20261023/personalized-mrna-vaccine-reduced-melanoma-recurrence-risk-42-after-surgery",
+      "publishedAt": "2026-10-23"
+    },
+    {
+      "publisher": "Business Standard, Moderna and Merck late-stage melanoma trial",
+      "url": "https://www.business-standard.com/health/moderna-merck-cancer-vaccine-scores-big-win-in-late-stage-melanoma-trial-126082000170_1.html",
+      "publishedAt": "2026-08-20"
     }
-  ]
+  ],
+  "seoTitle": "WEF Top 10 Emerging Technologies 2026, Explained",
+  "seoDescription": "A plain-language guide to the WEF’s 2026 emerging technologies list, with a closer look at personalized cancer vaccines and quantum-safe encryption.",
+  "aiGenerated": true,
+  "corrections": [],
+  "status": "draft"
 }

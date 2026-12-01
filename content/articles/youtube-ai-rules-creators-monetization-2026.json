@@ -1,0 +1,46 @@
+{
+  "title": "YouTube’s AI rules for creators: what can lose monetization and what is allowed",
+  "slug": "youtube-ai-rules-creators-monetization-2026",
+  "excerpt": "YouTube clarified its rules on AI and low-quality videos in July 2026. Here is what can cost a channel its monetization, and what AI use is still fine.",
+  "body": "## Key points\n\n- YouTube clarified its monetization rules for “inauthentic content” in July 2026. TechCrunch reported that the clarifications rolled out on 16 July and apply to all YouTube Partner Program members.\n- Three kinds of content can lose monetization: generic or template-based videos, off-putting or distressing videos made to chase views, and AI personas discussing sensitive topics such as finance, legal or health issues.\n- YouTube’s policy is not a ban on AI. Reports say creators who use AI for editing, scripting or production can still qualify if the videos add unique value.\n- Creators must also disclose realistic content that is meaningfully altered or synthetic. Check YouTube’s help page for the current wording.\n\n## What changed\n\nThe rules build on a 2025 policy against mass-produced and repetitive videos. TechCrunch describes the July update as adding nuance to existing policies rather than creating a new ban. A channel with too much content of any of the three types can lose the ability to earn money, according to YouTube’s trust and safety chief, Matt Halprin, speaking in a Creator Insider video.\n\n## The three categories\n\n**1. Generic, repetitive or template-based content.** Videos that barely differ from one to the next. Halprin said even tutorials could be affected if they only repeat what is already common on the platform instead of adding something original.\n\n**2. Off-putting or distressing content.** Videos designed to be emotionally manipulative to chase views, such as staged scenes of an animal in distress that someone then rescues. Per TechCrunch, channels dedicated to this are removed from the program whether or not AI was used.\n\n**3. AI personas on sensitive topics.** YouTube does not want to reward creators who use AI-made representations of people to give advice on subjects such as finance, legal matters or health. RedShark News reports that YouTube names AI “doctors” and AI “lawyers” as examples.\n\n## What is still allowed\n\nHalprin said AI can help people make more high-quality content, which YouTube wants to encourage. TechRepublic reports that creators who use AI for editing, production or scripting can still qualify if their videos provide unique value and meet quality standards.\n\n## More tools and protections\n\nAt Made on YouTube 2026 in October, YouTube added AI help for drafting, thumbnails, testing and editing, according to RedShark News. The same report says likeness detection, which helps people find videos that use their face without permission, is now open to adults aged 18 and over, with speaking-voice detection planned later in 2026.\n\n## A practical checklist for creators\n\nAnalysis: these are our reading of the reports, not YouTube’s official advice.\n\n- Ask whether each video adds something a viewer could not get from a near-identical video.\n- Avoid template-style batches with only small changes.\n- Do not use an AI persona to give health, legal or money advice.\n- Disclose realistic synthetic or meaningfully altered content using YouTube’s upload settings.\n- Read YouTube’s own Partner Program policy before relying on this summary. Rules can change. This is not legal or financial advice.\n\n## What we do not know yet\n\n- How strictly the rules will be enforced for small channels in India or elsewhere.\n- Whether YouTube will publish examples of channels that lost monetization.",
+  "category": "internet-culture",
+  "contentType": "explainer",
+  "tags": [
+    "YouTube",
+    "creators",
+    "AI",
+    "monetization"
+  ],
+  "author": "Vantage Editorial Team",
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "coverImage": {
+    "src": "",
+    "alt": ""
+  },
+  "sources": [
+    {
+      "publisher": "TechCrunch, YouTube clarifies policies around AI slop and upsetting videos",
+      "url": "https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/",
+      "publishedAt": "2026-07-20"
+    },
+    {
+      "publisher": "TechRepublic, YouTube tightens monetization rules for AI-generated content",
+      "url": "https://www.techrepublic.com/de/article/news-youtube-ai-video-monetization-rules/"
+    },
+    {
+      "publisher": "RedShark News, Made on YouTube 2026: AI tools, likeness detection",
+      "url": "https://www.redsharknews.com/youtube-ai-creator-tools-likeness-detection-2026?hs_amp=true",
+      "publishedAt": "2026-10-05"
+    },
+    {
+      "publisher": "YouTube Help, Disclosing use of altered or synthetic content",
+      "url": "https://support.google.com/youtube/answer/14328491"
+    }
+  ],
+  "seoTitle": "YouTube’s AI rules for creators, explained",
+  "seoDescription": "What YouTube’s July 2026 rules mean for creators: three content types that can lose monetization, and how AI can still be used.",
+  "aiGenerated": true,
+  "corrections": [],
+  "status": "draft"
+}

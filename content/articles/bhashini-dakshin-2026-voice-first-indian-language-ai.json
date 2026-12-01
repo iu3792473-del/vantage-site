@@ -1,0 +1,52 @@
+{
+  "title": "BHASHINI shows voice-first Indian-language AI at Dakshin 2026",
+  "slug": "bhashini-dakshin-2026-voice-first-indian-language-ai",
+  "excerpt": "India’s government-backed language platform showed voice tools at a New Delhi policy dialogue. Here is what it says it supports and what remains unproven.",
+  "body": "## Key points\n\n- India’s government-backed multilingual AI platform, BHASHINI, showed voice-first language technology at the Dakshin 2026 policy dialogue in New Delhi on 17 and 18 November.\n- BHASHINI says it supports 36 Indian text languages, 23 Indian voice languages and 35 international languages.\n- The services shown include real-time translation, speech recognition, voice generation, transcription and transliteration.\n- These are the platform’s own coverage figures. The sources we read do not report independent accuracy tests.\n\n## What happened\n\nBHASHINI, run by the Digital India BHASHINI Division under the Ministry of Electronics and IT, took part in Dakshin 2026 at the India Habitat Centre in New Delhi. According to reports by Elets eGov and Indian Masterminds, it exhibited voice-based language tools to policymakers, diplomats and a senior minister.\n\n## What the platform says it offers\n\nThe sources describe language services for translation, speech-to-text, text-to-speech and transliteration, aimed at areas such as education, healthcare, banking and legal services. A government release in March 2026 described more than 20 language-technology services across 36 text and 23 voice languages.\n\n## Recent examples\n\n- In July 2026, Business Standard reported that Punjab National Bank planned to add BHASHINI’s capabilities so customers could use banking services by voice and text in several Indian languages.\n- NewsX reported that BHASHINI launched the VYOMA Innovation Challenge, which seeks open-source, voice-first AI tools that work without an internet connection. It builds on a handheld reference device called Sunno Sutra.\n\n## Why it matters\n\nIndia has many languages, and most online services work best in a few of them. Tools like this aim to let people use public and private services in their own language. Analysis: coverage numbers show how many languages a platform lists, not how well it works in each one. Quality can differ by language and task, and the sources we read do not publish accuracy results.\n\n## What we do not know yet\n\n- Independent accuracy and speed results for each language.\n- How widely the tools are used in daily life, beyond the platform’s own figures.\n- Which of the announced pilots, such as the banking integration, are live for the public.",
+  "category": "ai-technology",
+  "contentType": "news",
+  "tags": [
+    "BHASHINI",
+    "Indian languages",
+    "voice AI",
+    "India"
+  ],
+  "author": "Vantage Editorial Team",
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "coverImage": {
+    "src": "",
+    "alt": ""
+  },
+  "sources": [
+    {
+      "publisher": "Elets eGov, BHASHINI demonstrates multilingual AI at Dakshin 2026",
+      "url": "https://egov.eletsonline.com/?p=108307",
+      "publishedAt": "2026-11-19"
+    },
+    {
+      "publisher": "Indian Masterminds, BHASHINI showcases voice-first AI at Dakshin Day 2026",
+      "url": "https://indianmasterminds.com/news/bhashini-voice-first-ai-multilingual-technologies-dakshin-day-2026-251680/",
+      "publishedAt": "2026-11-19"
+    },
+    {
+      "publisher": "Press Information Bureau, Ministry of Electronics and IT",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2239132",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "publisher": "Business Standard, PNB partners Digital India BHASHINI",
+      "url": "https://www.business-standard.com/industry/banking/pnb-partners-digital-india-bhashini-to-offer-multilingual-ai-banking-126071600654_1.html",
+      "publishedAt": "2026-07-16"
+    },
+    {
+      "publisher": "NewsX, BHASHINI launches VYOMA challenge",
+      "url": "https://www.newsx.com/tech-and-auto/bhashini-launches-vyoma-challenge-to-build-offline-ai-solutions-in-indian-languages-229600/"
+    }
+  ],
+  "seoTitle": "BHASHINI shows voice-first Indian AI at Dakshin 2026",
+  "seoDescription": "What BHASHINI showed at Dakshin 2026, the languages it says it supports, and why coverage figures are not the same as proven quality.",
+  "aiGenerated": true,
+  "corrections": [],
+  "status": "draft"
+}
