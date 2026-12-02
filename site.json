@@ -9,34 +9,44 @@
     "email": "",
     "formUrl": ""
   },
-  "googleSiteVerification": "YHnedXvnV0ZymwsDxi8e6_iw5sT0w9V3gAcVgOczQGE",
+  "googleSiteVerification": "",
   "headHtml": "<meta name=\"monetag\" content=\"475373fd410428626e25e7672c67e6c2\"><script src=\"https://quge5.com/88/tag.min.js\" data-zone=\"318549\" async data-cfasync=\"false\"></script>",
-  "aiDisclosure": "Drafted with AI assistance and reviewed by a human editor before publication.",
+  "aiDisclosure": "Written with AI assistance from the cited sources. Check the sources linked below.",
   "categories": [
     {
       "slug": "ai-technology",
       "name": "AI & Technology",
-      "description": "AI developments and the technology behind them, explained plainly."
+      "description": "AI developments and the technology behind them, explained plainly.",
+      "color": "#0B7F73",
+      "colorDark": "#2DD4BF"
     },
     {
       "slug": "internet-culture",
       "name": "Internet Culture",
-      "description": "How people use, shape and talk about the internet."
+      "description": "How people use, shape and talk about the internet.",
+      "color": "#B45309",
+      "colorDark": "#F2B65D"
     },
     {
       "slug": "science-discoveries",
       "name": "Science & Discoveries",
-      "description": "Findings and breakthroughs, with the evidence stated."
+      "description": "Findings and breakthroughs, with the evidence stated.",
+      "color": "#5B3FD0",
+      "colorDark": "#A78BFA"
     },
     {
       "slug": "digital-business",
       "name": "Digital Business",
-      "description": "How software and online companies make decisions."
+      "description": "How software and online companies make decisions.",
+      "color": "#1D4ED8",
+      "colorDark": "#60A5FA"
     },
     {
       "slug": "research-insights",
       "name": "Research & Insights",
-      "description": "Reports and comparisons, each with its method stated."
+      "description": "Reports and comparisons, each with its method stated.",
+      "color": "#BE123C",
+      "colorDark": "#FB7185"
     }
   ],
   "pages": {
