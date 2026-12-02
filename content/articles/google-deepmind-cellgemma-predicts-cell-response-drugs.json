@@ -1,0 +1,48 @@
+{
+  "title": "Google DeepMind releases CellGemma, an open model that predicts how cells respond to drugs",
+  "slug": "google-deepmind-cellgemma-predicts-cell-response-drugs",
+  "excerpt": "Google says its new open model helps researchers prioritise cancer treatment ideas before lab tests. The thyroid cancer result is from lab cultures, not patients.",
+  "body": "## Key points\n\n- Google DeepMind has released CellGemma, an open model built on its Gemma family that predicts how human cells respond to medicines.\n- Google says the aim is to help researchers prioritise cancer treatment strategies before running lab experiments.\n- Google says drugs chosen using its virtual screens made resistant thyroid cancer cells vulnerable to engineered immune cells in laboratory cultures.\n- These are lab results announced by the company. They are not clinical results and we have not seen peer-reviewed publication.\n\n## What was announced\n\nDeepMind announced CellGemma on 1 December. According to Google’s blog post, the model predicts how human cells respond to candidate treatments so researchers can prioritise which cancer therapy strategies to test. The model is open, and Google has published a model card in its Gemma documentation, Digg reports.\n\n## What Google says it showed\n\nGoogle says that drugs selected using CellGemma’s virtual screens made resistant thyroid cancer cells more susceptible to engineered immune cells in lab cultures. That claim comes from Google. A result in cultured cells is an early step, and many such findings do not carry over to patients.\n\n## Background\n\nCellGemma follows earlier Google work with Yale University. In October 2025 the company released a separate 27-billion-parameter model, Cell2Sentence-Scale (C2S-Scale), built on Gemma for single-cell analysis. Google said then that its predictions were confirmed in laboratory experiments and that the result was an early step.\n\n## Why it matters\n\nAnalysis: tools that predict how cells react to drugs could save researchers time and cost by narrowing which experiments are worth running. That is the promise, not yet a proven benefit. Drug development still depends on lab testing, animal studies and clinical trials.\n\n## What we do not know yet\n\n- How accurate CellGemma is across different cancers and cell types.\n- Whether independent researchers can reproduce Google’s thyroid cancer result.\n- Whether any treatment based on this work will reach clinical trials.",
+  "category": "science-discoveries",
+  "contentType": "news",
+  "tags": [
+    "Google DeepMind",
+    "CellGemma",
+    "cancer research",
+    "open models"
+  ],
+  "author": "Vantage Editorial Team",
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "coverImage": {
+    "src": "",
+    "alt": ""
+  },
+  "sources": [
+    {
+      "publisher": "Google, CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "publisher": "Digg, Google releases CellGemma to give cancer research a virtual first pass",
+      "url": "https://digg.com/ai/4bplxp8q",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "publisher": "La Nación, Google DeepMind lanza CellGemma",
+      "url": "https://www.lanacion.com.ar/tecnologia/google-deepmind-lanza-cellgemma-una-ia-que-simula-celulas-humanas-para-acelerar-la-lucha-contra-el-nid01122026/",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "publisher": "Google, How a Gemma model helped discover a new potential cancer therapy pathway",
+      "url": "https://blog.google/technology/ai/google-gemma-ai-cancer-therapy-discovery/",
+      "publishedAt": "2025-10-15"
+    }
+  ],
+  "seoTitle": "Google DeepMind releases CellGemma for cancer research",
+  "seoDescription": "Google’s open CellGemma model predicts how cells respond to drugs. What was announced, what Google claims, and what is still unproven.",
+  "aiGenerated": true,
+  "corrections": [],
+  "status": "published"
+}

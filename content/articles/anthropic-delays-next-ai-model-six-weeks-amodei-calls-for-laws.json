@@ -1,0 +1,68 @@
+{
+  "title": "Anthropic delays its next AI model by at least six weeks and urges laws to slow the frontier",
+  "slug": "anthropic-delays-next-ai-model-six-weeks-amodei-calls-for-laws",
+  "excerpt": "Anthropic’s CEO says training of the next model is postponed to January for security and alignment work. Here is what he proposed and how others have responded.",
+  "body": "## Key points\n\n- Anthropic chief executive Dario Amodei said on Monday 30 November that the company has delayed pretraining of its next AI model by at least six weeks, from November to January.\n- The stated reasons are to improve the security protecting the model’s weights and its alignment with human goals, according to TechCrunch and Reuters coverage.\n- Amodei also called for legislation. IANS reports it would include mandatory risk assessments, independent testing and oversight of frontier AI companies.\n- OpenAI leaders Sam Altman and Greg Brockman were reported to have publicly echoed the call to slow down, without detailing how it would be enforced.\n\n**Disclosure:** Anthropic makes Claude, the AI assistant that helps prepare Vantage drafts. For this story we rely on independent reporting, which is linked below.\n\n## What happened\n\nIn an essay published on Monday, Amodei said Anthropic postponed the pretraining of its next model by at least six weeks. Android Authority reports that the company is moving more than 100 employees from other work to alignment, security, monitoring and safeguards during the delay. IANS reports that some product launches were also postponed.\n\n## What Amodei is asking for\n\nAmodei used the essay to argue that AI companies and governments should slow the pace of frontier development. Morning Brew describes a five-point security plan that he sees as a basis for legislation. IANS reports that the proposals include mandatory risk assessments, independent testing and oversight. Business Today notes that Amodei called six weeks a significant delay in a fiercely competitive market.\n\n## OpenAI’s reaction\n\nAI newsletters Latent Space and The Neuron report that Altman and Brockman echoed the call to pace the development of superintelligence. They describe the response as vague about how limits would be enforced. We have not seen OpenAI’s own statement, so check it directly before relying on this point.\n\n## Why it matters\n\nA leading AI developer has publicly paused its own training run and asked for rules that would apply to its competitors too. Analysis: the key test is whether rivals follow, because a delay by one company does little if the others keep moving. That is our interpretation, not a reported fact.\n\n## What we do not know yet\n\n- Whether other major AI developers will delay their own training.\n- How lawmakers will respond to the proposed legislation.\n- Which of Anthropic’s planned launches will be delayed, and for how long.",
+  "category": "ai-technology",
+  "contentType": "news",
+  "tags": [
+    "Anthropic",
+    "AI safety",
+    "regulation",
+    "OpenAI"
+  ],
+  "author": "Vantage Editorial Team",
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "coverImage": {
+    "src": "",
+    "alt": ""
+  },
+  "sources": [
+    {
+      "publisher": "TechCrunch, Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "publisher": "Al Jazeera, Anthropic delays AI model release to focus on safer technology",
+      "url": "https://aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "publisher": "The National, Amodei calls for AI guardrails and delays Claude update",
+      "url": "https://www.thenationalnews.com/future/technology/2026/11/30/ai-regulation-anthropic-amodei-claude-update/",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "publisher": "Android Authority, Anthropic has delayed its next Claude model by at least six weeks",
+      "url": "https://www.androidauthority.com/anthropic-claude-model-delay-six-weeks-3741590/",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "publisher": "IANS, Anthropic delays next AI model for safety work",
+      "url": "https://ianslive.in/anthropic-delays-next-ai-model-for-safety-work--20261201072703",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "publisher": "Business Today, Anthropic delays next AI model training by six weeks",
+      "url": "https://www.businesstoday.in/technology/news/story/anthropic-delays-next-ai-model-training-by-six-weeks-as-dario-amodei-pushes-for-stricter-ai-laws-570434-2026-12-01",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "publisher": "Morning Brew, Anthropic delays its next model in the name of safety",
+      "url": "https://www.morningbrew.com/stories/anthropic-delays-its-next-model-in-the-name-of-safety",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "publisher": "The Neuron, Everything that happened in AI today, 1 December 2026",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/",
+      "publishedAt": "2026-12-01"
+    }
+  ],
+  "seoTitle": "Anthropic delays next AI model, urges laws to slow AI",
+  "seoDescription": "Anthropic postponed training its next model by six weeks and called for AI laws. What was announced, what was proposed, and what is unknown.",
+  "aiGenerated": true,
+  "corrections": [],
+  "status": "published"
+}
