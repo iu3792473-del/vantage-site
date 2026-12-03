@@ -1,0 +1,27 @@
+{
+  "title": "यहाँ हेडलाइन लिखें",
+  "slug": "yahan-english-akshar-mein-likhen",
+  "category": "yojana",
+  "summary": [
+    "पहली लाइन: सबसे ज़रूरी जवाब।",
+    "दूसरी लाइन: कौन आवेदन कर सकता है।",
+    "तीसरी लाइन: कहाँ और कैसे आवेदन करें।"
+  ],
+  "eligibility": ["पहली शर्त", "दूसरी शर्त"],
+  "documents": ["आधार कार्ड", "बैंक पासबुक"],
+  "steps": ["पहला कदम", "दूसरा कदम", "तीसरा कदम"],
+  "lastDate": "2026-12-31",
+  "dates": [
+    { "label": "आवेदन शुरू", "date": "2026-12-01" },
+    { "label": "आख़िरी तारीख़", "date": "2026-12-31" }
+  ],
+  "officialLink": "https://example.com/yahan-asli-link-lagayen",
+  "lastUpdated": "2026-12-03",
+  "status": "draft",
+  "officialChecked": false,
+  "ageMin": 18,
+  "ageMax": 40,
+  "states": ["सभी"],
+  "groups": ["सभी"],
+  "keywords": "english shabd jo log search karte hain"
+}
